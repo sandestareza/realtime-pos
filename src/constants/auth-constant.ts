@@ -1,0 +1,50 @@
+export const INITIAL_LOGIN_FORM = { email: "", password: "" };
+
+export const INITIAL_STATE_LOGIN_FORM = { status: "idle", error: {
+  email: [],
+  password: [],
+  _form: [],
+} };
+
+export const INITIAL_STATE_PROFILE = {
+  id: "",
+  name: "",
+  avatar_url: "",
+  role: "",
+}
+
+export const INITIAL_CREATE_USER_FORM = {
+  name: '',
+  role: '',
+  avatar_url: '',
+  email: '',
+  password: '',
+};
+
+export const INITIAL_STATE_CREATE_USER = {
+  status: 'idle',
+  errors: {
+    email: [],
+    password: [],
+    name: [],
+    role: [],
+    avatar_url: [],
+    _form: [],
+  },
+};
+
+export const ROLE_LIST = [
+  {
+    value: 'admin',
+    label: 'Admin',
+  },
+  {
+    value: 'kitchen',
+    label: 'Kitchen',
+  },
+  {
+    value: 'cashier',
+    label: 'Cashier',
+  },
+];
+
