@@ -1,13 +1,11 @@
-import { FieldValues, Path, UseFormReturn } from 'react-hook-form';
+import { FieldValues, Path, UseFormReturn } from "react-hook-form";
 import {
   FormControl,
   FormField,
   FormItem,
   FormLabel,
   FormMessage,
-} from '../ui/form';
-import { Input } from '../ui/input';
-import { Textarea } from '../ui/textarea';
+} from "../ui/form";
 import {
   Select,
   SelectContent,
@@ -16,8 +14,8 @@ import {
   SelectLabel,
   SelectTrigger,
   SelectValue,
-} from '../ui/select';
-import { cn } from '@/lib/utils';
+} from "../ui/select";
+import { cn } from "@/lib/utils";
 
 export default function FormSelect<T extends FieldValues>({
   form,
@@ -28,6 +26,7 @@ export default function FormSelect<T extends FieldValues>({
   form: UseFormReturn<T>;
   name: Path<T>;
   label: string;
+  placeholder?: string;
   selectItem: { value: string; label: string; disabled?: boolean }[];
 }) {
   return (
@@ -40,8 +39,8 @@ export default function FormSelect<T extends FieldValues>({
           <FormControl>
             <Select {...rest} onValueChange={onChange}>
               <SelectTrigger
-                className={cn('w-full', {
-                  'border-red-500': form.formState.errors[name]?.message,
+                className={cn("w-full", {
+                  "border-red-500": form.formState.errors[name]?.message,
                 })}
               >
                 <SelectValue placeholder={`Select ${label}`}></SelectValue>
